@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_block.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_block.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_activity_settings.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_btn_safe.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/btn_safe.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_more_vert.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_more_vert.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.smishguard.app-main-43:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.smishguard.app-main-43:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_circle_avatar.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/circle_avatar.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_item_sms_elder.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/item_sms_elder.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_activity_message_detail_elder.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/activity_message_detail_elder.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.smishguard.app-main-43:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_edit_text_bg.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/edit_text_bg.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_activity_send_message.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/activity_send_message.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_message.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_message.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_pill_safe.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/pill_safe.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_item_sms.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/item_sms.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_check.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_delete.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_edit_text_bg_elder.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/edit_text_bg_elder.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/color_bottom_nav_colors.xml.flat",
+        "source": "com.smishguard.app-main-43:/color/bottom_nav_colors.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_activity_message_detail.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/activity_message_detail.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_circle_avatar_elder.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/circle_avatar_elder.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_bottom_nav_bg.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/bottom_nav_bg.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_warning.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_btn_primary.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/btn_primary.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_btn_danger.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/btn_danger.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_card_bg_elder.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/card_bg_elder.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_pill_danger.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/pill_danger.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_shield.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_shield.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_settings.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_circle_dot.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/circle_dot.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_card_bg_normal.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/card_bg_normal.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_card_bg_selected.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/card_bg_selected.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/drawable_ic_compose.xml.flat",
+        "source": "com.smishguard.app-main-43:/drawable/ic_compose.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_activity_main_elder.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/activity_main_elder.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_activity_main.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.smishguard.app-debug-41:/layout_activity_onboarding.xml.flat",
+        "source": "com.smishguard.app-main-43:/layout/activity_onboarding.xml"
+    }
+]

@@ -1,0 +1,740 @@
+-- Merging decision tree log ---
+provider#androidx.startup.InitializationProvider
+INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:102:9-110:20
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\1cd6141995e34e72a347e6b97fd4976f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\1cd6141995e34e72a347e6b97fd4976f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:106:13-31
+	android:authorities
+		INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:104:13-68
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:105:13-37
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:103:13-67
+manifest
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:2:1-112:12
+INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:2:1-112:12
+INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:2:1-112:12
+INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:2:1-112:12
+MERGED from [androidx.databinding:viewbinding:8.12.3] C:\Users\Bebob\.gradle\caches\8.13\transforms\0355fa62ee725ada6bddb690a2306085\transformed\jetified-viewbinding-8.12.3\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f1014baa4d0e3d44b1a79eeee8304335\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Bebob\.gradle\caches\8.13\transforms\f7f7917d48dd9c1ac8505026cd3e7b37\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\b6cd43a871e23c0f9007d9f985c0dc2a\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\2c6dcf7a95d68f6855f76dd07d2ab119\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Bebob\.gradle\caches\8.13\transforms\4d6f0d98b88a9b817cec88ba82ad3d99\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Bebob\.gradle\caches\8.13\transforms\aac9b8bc3feffa4b6cab014788fd8934\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\3100c14b03d9c58e3cc429827d586fee\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\4e324f69868e2e68a707d3197c513942\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d2a7b35ff0c543a9a21b8ea8e923fbcc\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [com.google.android.gms:play-services-location:21.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\8df0da8f7f9a49a60ea0604495d75e9d\transformed\jetified-play-services-location-21.2.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\2d4466e27c178a2794215c835afee499\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\eb5f0632ec156f58d26e81c70a964292\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Bebob\.gradle\caches\8.13\transforms\16340b245204f54c57e586bf1b27633a\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\211eef737fe97e491ef5febe87a467ed\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\f8dab553480e97664443d373380452bf\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\756cf1aa76472901d0b35f3e3d63ecdb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b4666cacb608c70a31981df473626b6a\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\fc5def6a6557c92f63eee1aa1649b901\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f9099643e4c25511878a86d7e58ea09b\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\0ef42de24447c0e781f05caae8de6247\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\958ab46dfccd0121c2517597a6a737af\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\8ec382b4fe43005bffe3b12f30030a2d\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\08129b6545b120aded41ea44c6d054fd\transformed\jetified-lifecycle-service-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\2863c131b8c0f15a85860c706eeaeb0a\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\e88996d6e547a1d0ff624b87716ffa6b\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\736de99d26952e59991a4a2957da4402\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d37da636554530b2eaed56831933792a\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\196097c7a2c849cbc007a59610f808d4\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b910baf222da4f06618617afb413d012\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\43e8302e689c72c32bcf994a4408a12f\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\5e8e3e51ed8de30eafa639dccfe0ff66\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\bc7894922d840184445ab09bee41d0d6\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b720dbf508498f4d2b10b202fa09f16a\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\6410d73beb4c879559fb1e4fb3e38329\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d01c4606dab5e5136dc375d9b72381ab\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\320a16d7f9b1ad538087d49fa7cd139f\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f714ae5078572e9d552828d4040413cb\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4bbd59099dc96e5a9abc6a99dc82e740\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\1cd6141995e34e72a347e6b97fd4976f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\0ac2eef7e283382f827474e33e318408\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\79947a753c33852cfa67e4e631cfcc38\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\84d335b35e48b4564340dcc25bbf5b7b\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\5c668d94c3b9e93168510f34122440fe\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\3584e14df0a1efa4681901ede1db00f2\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\23db12554347c0c4b5808e3a2904555e\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b78e835135a9907d45a8de83e8070a4e\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECEIVE_SMS
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:5:5-69
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:5:22-67
+uses-permission#android.permission.READ_SMS
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:6:5-66
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.SEND_SMS
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:7:5-66
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:7:22-64
+uses-permission#android.permission.INTERNET
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:8:5-66
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:8:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:9:5-78
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:9:22-76
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:10:5-78
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:10:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:11:5-80
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:11:22-78
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:12:5-76
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:12:22-74
+uses-permission#android.permission.VIBRATE
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:13:5-65
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:13:22-63
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:14:5-80
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:5-81
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:14:22-78
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:15:5-74
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:15:22-72
+uses-permission#android.permission.READ_CONTACTS
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:16:5-71
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:16:22-69
+uses-permission#android.permission.ACCESS_NOTIFICATION_POLICY
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:17:5-84
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:17:22-82
+application
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:19:5-111:19
+INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:19:5-111:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f1014baa4d0e3d44b1a79eeee8304335\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f1014baa4d0e3d44b1a79eeee8304335\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Bebob\.gradle\caches\8.13\transforms\f7f7917d48dd9c1ac8505026cd3e7b37\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Bebob\.gradle\caches\8.13\transforms\f7f7917d48dd9c1ac8505026cd3e7b37\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-location:21.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\8df0da8f7f9a49a60ea0604495d75e9d\transformed\jetified-play-services-location-21.2.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:21.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\8df0da8f7f9a49a60ea0604495d75e9d\transformed\jetified-play-services-location-21.2.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\2d4466e27c178a2794215c835afee499\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\2d4466e27c178a2794215c835afee499\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\eb5f0632ec156f58d26e81c70a964292\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\eb5f0632ec156f58d26e81c70a964292\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\1cd6141995e34e72a347e6b97fd4976f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\1cd6141995e34e72a347e6b97fd4976f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\0ac2eef7e283382f827474e33e318408\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\0ac2eef7e283382f827474e33e318408\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:24:9-35
+	android:label
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:22:9-41
+	android:roundIcon
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:23:9-54
+	android:icon
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:21:9-43
+	android:allowBackup
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:20:9-35
+	android:theme
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:25:9-48
+	android:usesCleartextTraffic
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:26:9-44
+activity#com.smishguard.app.ui.OnboardingActivity
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:29:9-37:20
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:31:13-36
+	android:theme
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:32:13-52
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:30:13-50
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:33:13-36:29
+action#android.intent.action.MAIN
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:34:17-68
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:34:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:35:17-76
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:35:27-74
+activity#com.smishguard.app.ui.MainActivity
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:40:9-56:20
+	android:launchMode
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:43:13-43
+	android:windowSoftInputMode
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:44:13-55
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:42:13-36
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:41:13-44
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme:sms
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:45:13-50:29
+action#android.intent.action.VIEW
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:46:17-68
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:46:25-66
+category#android.intent.category.DEFAULT
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:47:17-75
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:47:27-73
+category#android.intent.category.BROWSABLE
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:48:17-77
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:48:27-75
+data
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:49:17-45
+	android:scheme
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:49:23-43
+	android:mimeType
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:84:23-73
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.DEFAULT+data:scheme:smsto
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:51:13-55:29
+activity#com.smishguard.app.ui.MessageDetailActivity
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:58:9-61:60
+	android:parentActivityName
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:61:13-58
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:60:13-37
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:59:13-53
+activity#com.smishguard.app.ui.SendMessageActivity
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:63:9-67:57
+	android:parentActivityName
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:66:13-58
+	android:windowSoftInputMode
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:67:13-55
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:65:13-37
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:64:13-51
+activity#com.smishguard.app.ui.SettingsActivity
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:69:9-72:60
+	android:parentActivityName
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:72:13-58
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:71:13-37
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:70:13-48
+receiver#com.smishguard.app.receivers.SmsReceiver
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:75:9-86:20
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:77:13-36
+	android:permission
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:78:13-66
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:76:13-50
+intent-filter#action:name:android.provider.Telephony.SMS_RECEIVED
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:79:13-81:29
+	android:priority
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:79:28-50
+action#android.provider.Telephony.SMS_RECEIVED
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:80:17-81
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:80:25-79
+intent-filter#action:name:android.provider.Telephony.WAP_PUSH_DELIVER+data:mimeType:application/vnd.wap.mms-message
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:82:13-85:29
+action#android.provider.Telephony.WAP_PUSH_DELIVER
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:83:17-85
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:83:25-83
+receiver#com.smishguard.app.receivers.BootReceiver
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:88:9-94:20
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:90:13-36
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:89:13-51
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:91:13-93:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:92:17-78
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:92:25-76
+service#com.smishguard.app.services.SmsAnalysisService
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:96:9-98:39
+	android:exported
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:98:13-37
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:97:13-56
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:107:13-109:51
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:34:13-36:52
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:109:17-49
+	android:name
+		ADDED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml:108:17-68
+uses-sdk
+INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.12.3] C:\Users\Bebob\.gradle\caches\8.13\transforms\0355fa62ee725ada6bddb690a2306085\transformed\jetified-viewbinding-8.12.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.12.3] C:\Users\Bebob\.gradle\caches\8.13\transforms\0355fa62ee725ada6bddb690a2306085\transformed\jetified-viewbinding-8.12.3\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f1014baa4d0e3d44b1a79eeee8304335\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f1014baa4d0e3d44b1a79eeee8304335\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Bebob\.gradle\caches\8.13\transforms\f7f7917d48dd9c1ac8505026cd3e7b37\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Bebob\.gradle\caches\8.13\transforms\f7f7917d48dd9c1ac8505026cd3e7b37\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\b6cd43a871e23c0f9007d9f985c0dc2a\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\b6cd43a871e23c0f9007d9f985c0dc2a\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\2c6dcf7a95d68f6855f76dd07d2ab119\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\2c6dcf7a95d68f6855f76dd07d2ab119\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Bebob\.gradle\caches\8.13\transforms\4d6f0d98b88a9b817cec88ba82ad3d99\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Bebob\.gradle\caches\8.13\transforms\4d6f0d98b88a9b817cec88ba82ad3d99\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Bebob\.gradle\caches\8.13\transforms\aac9b8bc3feffa4b6cab014788fd8934\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Bebob\.gradle\caches\8.13\transforms\aac9b8bc3feffa4b6cab014788fd8934\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\3100c14b03d9c58e3cc429827d586fee\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\3100c14b03d9c58e3cc429827d586fee\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\4e324f69868e2e68a707d3197c513942\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\4e324f69868e2e68a707d3197c513942\transformed\jetified-room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d2a7b35ff0c543a9a21b8ea8e923fbcc\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d2a7b35ff0c543a9a21b8ea8e923fbcc\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-location:21.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\8df0da8f7f9a49a60ea0604495d75e9d\transformed\jetified-play-services-location-21.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\8df0da8f7f9a49a60ea0604495d75e9d\transformed\jetified-play-services-location-21.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\2d4466e27c178a2794215c835afee499\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\2d4466e27c178a2794215c835afee499\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\eb5f0632ec156f58d26e81c70a964292\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\eb5f0632ec156f58d26e81c70a964292\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Bebob\.gradle\caches\8.13\transforms\16340b245204f54c57e586bf1b27633a\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\Bebob\.gradle\caches\8.13\transforms\16340b245204f54c57e586bf1b27633a\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\211eef737fe97e491ef5febe87a467ed\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\211eef737fe97e491ef5febe87a467ed\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\f8dab553480e97664443d373380452bf\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\f8dab553480e97664443d373380452bf\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\756cf1aa76472901d0b35f3e3d63ecdb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\756cf1aa76472901d0b35f3e3d63ecdb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b4666cacb608c70a31981df473626b6a\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b4666cacb608c70a31981df473626b6a\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\fc5def6a6557c92f63eee1aa1649b901\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\fc5def6a6557c92f63eee1aa1649b901\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f9099643e4c25511878a86d7e58ea09b\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f9099643e4c25511878a86d7e58ea09b\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\0ef42de24447c0e781f05caae8de6247\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\0ef42de24447c0e781f05caae8de6247\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\958ab46dfccd0121c2517597a6a737af\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\958ab46dfccd0121c2517597a6a737af\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\8ec382b4fe43005bffe3b12f30030a2d\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\8ec382b4fe43005bffe3b12f30030a2d\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\08129b6545b120aded41ea44c6d054fd\transformed\jetified-lifecycle-service-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\08129b6545b120aded41ea44c6d054fd\transformed\jetified-lifecycle-service-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\2863c131b8c0f15a85860c706eeaeb0a\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\2863c131b8c0f15a85860c706eeaeb0a\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\e88996d6e547a1d0ff624b87716ffa6b\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\e88996d6e547a1d0ff624b87716ffa6b\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\736de99d26952e59991a4a2957da4402\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\736de99d26952e59991a4a2957da4402\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d37da636554530b2eaed56831933792a\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d37da636554530b2eaed56831933792a\transformed\jetified-core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\196097c7a2c849cbc007a59610f808d4\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\196097c7a2c849cbc007a59610f808d4\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b910baf222da4f06618617afb413d012\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b910baf222da4f06618617afb413d012\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\43e8302e689c72c32bcf994a4408a12f\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\43e8302e689c72c32bcf994a4408a12f\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\5e8e3e51ed8de30eafa639dccfe0ff66\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\5e8e3e51ed8de30eafa639dccfe0ff66\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\bc7894922d840184445ab09bee41d0d6\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\bc7894922d840184445ab09bee41d0d6\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b720dbf508498f4d2b10b202fa09f16a\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b720dbf508498f4d2b10b202fa09f16a\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\6410d73beb4c879559fb1e4fb3e38329\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\6410d73beb4c879559fb1e4fb3e38329\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d01c4606dab5e5136dc375d9b72381ab\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\d01c4606dab5e5136dc375d9b72381ab\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\320a16d7f9b1ad538087d49fa7cd139f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\320a16d7f9b1ad538087d49fa7cd139f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f714ae5078572e9d552828d4040413cb\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\f714ae5078572e9d552828d4040413cb\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4bbd59099dc96e5a9abc6a99dc82e740\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4bbd59099dc96e5a9abc6a99dc82e740\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\1cd6141995e34e72a347e6b97fd4976f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\1cd6141995e34e72a347e6b97fd4976f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\0ac2eef7e283382f827474e33e318408\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\0ac2eef7e283382f827474e33e318408\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\79947a753c33852cfa67e4e631cfcc38\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\79947a753c33852cfa67e4e631cfcc38\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\84d335b35e48b4564340dcc25bbf5b7b\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\84d335b35e48b4564340dcc25bbf5b7b\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\5c668d94c3b9e93168510f34122440fe\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\5c668d94c3b9e93168510f34122440fe\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\3584e14df0a1efa4681901ede1db00f2\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\3584e14df0a1efa4681901ede1db00f2\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\23db12554347c0c4b5808e3a2904555e\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\23db12554347c0c4b5808e3a2904555e\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b78e835135a9907d45a8de83e8070a4e\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\b78e835135a9907d45a8de83e8070a4e\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Documentos\Universidad\Tesis\App\SmishGuard\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:23:22-65
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:26:22-74
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:116:13-120:29
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\7d6f276e92e52e152d24245ddc92d6e8\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:25-85
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Bebob\.gradle\caches\8.13\transforms\c5152bc3f39b2788f266f2687917204e\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\61c02f3b7a1717698c3edd8ed89d37fd\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4b0495ad6692a9da2ff2f2e2c9efa0d0\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\eb5f0632ec156f58d26e81c70a964292\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\eb5f0632ec156f58d26e81c70a964292\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\eb5f0632ec156f58d26e81c70a964292\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\df09256a8a101565fad15a3262bab6c8\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+permission#com.smishguard.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+uses-permission#com.smishguard.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\4edbc4166d7f5e5eb63d1ac98915416c\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Bebob\.gradle\caches\8.13\transforms\477256bfb4b2b7044bbadfa598819ca5\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

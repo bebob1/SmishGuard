@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/n_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:gravity="center"
+        android:text="🛡"
+        android:textSize="40sp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SmishGuard"
+        android:textColor="@color/n_text_primary"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.02"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Protección inteligente contra smishing"
+        android:textColor="@color/n_text_secondary"
+        android:textSize="15sp"
+        android:layout_marginBottom="56dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_bg_normal"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Una pregunta rápida"
+            android:textColor="@color/n_text_secondary"
+            android:textSize="12sp"
+            android:textAllCaps="true"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿Tienes 65 años o más?"
+            android:textColor="@color/n_text_primary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Si seleccionas sí, activamos una interfaz con letras grandes, colores claros y botones más fáciles de usar."
+            android:textColor="@color/n_text_secondary"
+            android:textSize="14sp"
+            android:lineSpacingMultiplier="1.5"
+            android:layout_marginBottom="28dp"/>
+
+        <Button
+            android:id="@+id/btnElderYes"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Sí, tengo 65 años o más"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/n_accent"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnElderNo"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="No, continuar"
+            android:textSize="15sp"
+            android:backgroundTint="@color/n_surface2"/>
+    </LinearLayout>
+</LinearLayout>

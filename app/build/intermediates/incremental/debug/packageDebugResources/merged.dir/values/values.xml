@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#FF000000</color>
+    <color name="bottom_nav_selected">#6C63FF</color>
+    <color name="bottom_nav_unselected">#7A7F9A</color>
+    <color name="e_accent">@color/n_accent</color>
+    <color name="e_accent_soft">@color/n_accent_soft</color>
+    <color name="e_bg">@color/n_bg</color>
+    <color name="e_danger">@color/n_danger</color>
+    <color name="e_divider">@color/n_divider</color>
+    <color name="e_nav_bg">@color/n_nav_bg</color>
+    <color name="e_safe">@color/n_safe</color>
+    <color name="e_surface">@color/n_surface</color>
+    <color name="e_surface2">@color/n_surface2</color>
+    <color name="e_text_primary">@color/n_text_primary</color>
+    <color name="e_text_secondary">@color/n_text_secondary</color>
+    <color name="e_warn">@color/n_warn</color>
+    <color name="n_accent">#6C63FF</color>
+    <color name="n_accent_soft">#2A2647</color>
+    <color name="n_bg">#0F1117</color>
+    <color name="n_danger">#FF4D6A</color>
+    <color name="n_danger_soft">#2D1A22</color>
+    <color name="n_divider">#252840</color>
+    <color name="n_nav_bg">#13151F</color>
+    <color name="n_safe">#00D68F</color>
+    <color name="n_safe_soft">#0D2620</color>
+    <color name="n_surface">#1A1D27</color>
+    <color name="n_surface2">#22263A</color>
+    <color name="n_text_primary">#ECEDF5</color>
+    <color name="n_text_secondary">#7A7F9A</color>
+    <color name="n_warn">#FFB547</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">SmishGuard</string>
+    <style name="Theme.SmishGuard" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/n_accent</item>
+        <item name="colorPrimaryVariant">@color/n_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/n_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/n_bg</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/n_bg</item>
+        <item name="android:navigationBarColor">@color/n_nav_bg</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+    </style>
+    <style name="Theme.SmishGuard.Elder" parent="Theme.SmishGuard"/>
+</resources>

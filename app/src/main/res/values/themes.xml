@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Single dark theme for all modes -->
+    <style name="Theme.SmishGuard" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/n_accent</item>
+        <item name="colorPrimaryVariant">@color/n_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/n_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/n_bg</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/n_bg</item>
+        <item name="android:navigationBarColor">@color/n_nav_bg</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+    <!-- Elder uses identical theme -->
+    <style name="Theme.SmishGuard.Elder" parent="Theme.SmishGuard"/>
+</resources>
